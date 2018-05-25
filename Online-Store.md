@@ -1,0 +1,1 @@
+![Laptop](https://github.com/albina99/DigitalStore/blob/master/images/Capture.PNG)
